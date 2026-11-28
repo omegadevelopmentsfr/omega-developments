@@ -2,7 +2,7 @@ import type { NavItem, ProjectItem, ServiceItem, StatItem, TeamMember } from "@/
 
 export const siteConfig = {
   name: "Omega Developments",
-  url: "https://omegadevelopments.fr",
+  url: "https://omegadevelopmentsfr.dpdns.org",
   liveUrl: "https://omegadevelopmentsfr.dpdns.org/",
   description:
     "Omega Developments est une équipe de développement innovante spécialisée dans les solutions web modernes, les applications mobiles et le UI/UX design.",
